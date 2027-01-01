@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "nooversvisuals",
+  "version": "${version}",
+  "name": "Noovers Visuals",
+  "description": "QoL и визуальные улучшения для выживания на SMP.",
+  "authors": ["qNoovers"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.noovers.visuals.NooversVisuals"]
+  },
+  "mixins": [
+    "nooversvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
